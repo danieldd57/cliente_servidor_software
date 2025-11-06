@@ -1,6 +1,6 @@
 Integrantes:
 
 
-Laura Urueña
-Jazmin Moreno
+Laura Urueña,
+Jazmin Moreno,
 Daniel Vargas
