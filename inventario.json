@@ -1,0 +1,50 @@
+[
+  {
+    "codigo": "2321341",
+    "nombre": "laura",
+    "tipo": "sds",
+    "estado": "Disponible"
+  },
+  {
+    "codigo": "33333",
+    "nombre": "nuevoEquipo",
+    "tipo": "Samsung",
+    "estado": "En uso"
+  },
+  {
+    "codigo": "454545",
+    "nombre": "Lenovo Slim",
+    "tipo": "Portatil Gama alta",
+    "estado": "Disponible"
+  },
+  {
+    "codigo": "1222",
+    "nombre": "Asus Vivobook",
+    "tipo": "Portatil Gama media",
+    "estado": "En uso"
+  },
+  {
+    "codigo": "344",
+    "nombre": "3423",
+    "tipo": "edf",
+    "estado": "en uso"
+  },
+  {
+    "codigo": "202129102",
+    "nombre": "daniel",
+    "tipo": "persona",
+    "estado": "en uso"
+  },
+  {
+    "codigo": "12345",
+    "nombre": "Telefono",
+    "tipo": "Inalambrico",
+    "estado": "En uso"
+  },
+  {
+    "codigo": "20111",
+    "nombre": "thinkpad",
+    "tipo": "empresarial",
+    "estado": "en suo"
+  }
+]
